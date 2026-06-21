@@ -255,4 +255,6 @@ P3,4,6
 
 ![stats ss](<Screenshot 2026-06-20 160254.png>)
 
+## Acknowledgements
 
+This project is based on an open-source CPU Scheduling implementation. The codebase has been modified and maintained for learning and educational purposes.
